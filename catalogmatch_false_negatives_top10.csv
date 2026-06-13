@@ -1,0 +1,11 @@
+title_left,title_right,brand_left,brand_right,label,prediction,score,is_hard_negative,word_jaccard,numeric_jaccard,embedding_title_cosine,error_reason
+kolečko 8 13-32z SunRace index pro e-bike,"SunRace MFE60 Srew-On Cassette 8-speed, chrom",,SunRace,1,0,0.0014285714285714286,False,0.07692307692307693,0.0,0.39288348,numeric/model tokens conflict
+Canon Original PFI-107C Cyan Ink,Cartucho Canon PFI-107 C Cian,,Canon,1,0,0.06008397668492358,False,0.1111111111111111,0.0,0.5401986,numeric/model tokens conflict
+Probiotic Detangler For Dogs & Cats,Skout's Honor Detangler Honeysuckle 8oz,Skout's Honor,,1,0,0.0636979686979687,False,0.09090909090909091,0.0,0.24423397,requires manual inspection
+"Skout's Honor Probiotic Unscented Pet Shampoo & Conditioner, 16-oz bottle",Skout D Shmpo Cond Unscnt 16oz,,Skouts Honor,1,0,0.07204776176204748,False,0.0625,0.0,0.26178896,numeric/model tokens conflict; large title-length difference
+TruGlo Tru-Tec 20mm Tactical Red Dot Sight,TruGlo20mm TruTec Red Dot With 2 Base Mounts,,,1,0,0.07497523761466825,False,0.15384615384615385,0.0,0.66796803,numeric/model tokens conflict
+Butcher BLCK DMND 2Bliss Ready,Specialized Tire Butcher 29 x 2.6 Black Diamond 2 bliss,,Specialized,1,0,0.10237094797433144,False,0.07142857142857142,0.0,0.30494213,numeric/model tokens conflict; large title-length difference
+Probiotic Shampoo For Dogs & Cats,Skout D Shmpo Hnysckl 16oz,Skout's Honor,Skouts Honor,1,0,0.10416387184244325,False,0.0,0.0,-0.00092545897,requires manual inspection
+Citizen Corso World Time Perpetual Calendar,Citizen Men's Eco-Drive World Timer leather Stainless Steel Watch AW1598-70X,Citizen,,1,0,0.11098731330630413,False,0.13333333333333333,0.0,0.3647977,large title-length difference
+Omega Seamaster DIVER 300MOMEGA CO-AXIAL MASTER CHRONOMETER 42 MM,Copy OMEGA Seamaster Steel Sedna Gold Chronometer 210.20.42.20.03.002,,,1,0,0.15679582710302353,False,0.21428571428571427,0.0,0.6135243,numeric/model tokens conflict
+MC.JFZ11.001 Acer Projector Lamp Replacement,ACER - OriginalLamp For ACER H6510BD Projector,,,1,0,0.1583748588673033,False,0.2222222222222222,0.0,0.65255463,numeric/model tokens conflict
